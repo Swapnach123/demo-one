@@ -1,0 +1,14 @@
+<!DOCTYPE html> 
+<html> 
+<head><title>Header Example</title></head> 
+<body> 
+<header> 
+<h1>Nature Blog</h1> 
+<nav> 
+<a href="#beauty">Beauty</a> | 
+<a href="#gardens">Gardens</a> | 
+<a href="#trees">Trees</a> 
+</nav> 
+</header> 
+</body> 
+</html> 
